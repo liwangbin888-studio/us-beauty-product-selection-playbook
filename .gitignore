@@ -1,0 +1,15 @@
+# Ignore local runtime exports, credentials, and temporary caches
+.DS_Store
+Thumbs.db
+*.csv
+*.xlsx
+*.json
+*.jsonl
+*.log
+*.env
+.env*
+secrets/
+credentials/
+browser_cache/
+private/
+internal/
